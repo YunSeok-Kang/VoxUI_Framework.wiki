@@ -1,2 +1,3 @@
 - UINavigationPopup 위에서 작동하는 Close 버튼은, 같은 기능을 가질 것으로 추정. Close 버튼 클릭 시, Pop() 기능만 작동시켜주면 자동으로 팝업창이 닫힐 수 있을 것으로 보임.
 - UINavigationPopup에 등록되어있지 않은 UI(관리되지 않은 UI)와, 등록된 UI(관리되고 있는 UI)는 분리시켜서 운용할 필요가 있다. 사용 시에 꼬여서 오류를 발생시킬 수 있다. (UINavigationPopup에는 등록되어있지 않은 UI에 붙어있는 Close 버튼을 클릭하면, Pop() 함수를 발동시킨다고 해보자. 그러면 엉뚱한 창이 닫히거나, 오류를 뱉을 것이다.)
+- UINavigationPopup에서 Push를 할 때, key 값 말고도 프리셋으로 지정된 옵션을 함께 넣을 수 있으면 좋겠다. 특정 옵션이 들어가있으면, Push되는 UI의 특정 버튼이 Activate 되지않게 하는 등, 여러 용도로 쓸 수 있을 것 같다.
